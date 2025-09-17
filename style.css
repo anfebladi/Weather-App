@@ -1,0 +1,64 @@
+body {
+    background-color: skyblue;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+#weather-container {
+    margin-top: 20px;
+    background-color: palegreen;
+    padding: 20px;
+    max-width: 400px;
+    border: 1px;
+    border-radius: 5%;
+    text-align: center;
+
+}
+h2, label, p {
+    color:rgb(5, 5, 5);
+    margin: 8px;
+    padding: 20px;
+}
+
+input {
+    border-radius: 10%;
+    width: calc(100% - 15px);
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    margin-top: 20px;
+    border: none;
+    
+}
+button {
+    background-color: skyblue;
+    color: black;
+    padding: 20px;
+    margin-top: 20px;
+    width: 100px;
+    border-radius: 10%;
+    border: none;
+}
+button:hover {
+    background-color: white;
+}
+#icon {
+    display: none;
+    padding: 20px;
+    margin:0;
+}
+
+
+#temp {
+    padding: 10px;
+    font-size: xx-large;
+    color:black;
+}
+
+#info {
+    font-size: x-large;
+    padding: 10px;
+    color: black;
+}
